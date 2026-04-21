@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sai Charan G | Network Engineer Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+      --nav: #111827;
+      --header: #0f172a;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--header);
+      color: white;
+      padding: 44px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+    }
+
+    header .subtitle {
+      margin: 10px 0 0;
+      font-size: 17px;
+      opacity: 0.95;
+    }
+
+    header .meta {
+      margin: 12px 0 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    header a {
+      color: white;
+      text-decoration: underline;
+    }
+
+    nav {
+      background: var(--nav);
+      padding: 12px 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 36px 18px;
+      max-width: 980px;
+      margin: auto;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 24px;
+      color: var(--text);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 999px;
+      padding: 8px 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .kpi {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      background: #fff;
+    }
+
+    .kpi strong {
+      display: block;
+      font-size: 20px;
+      color: var(--text);
+    }
+
+    .kpi span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .artifacts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .artifact {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .artifact img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .artifact .cap {
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 10px 0 0 18px;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .btn.secondary {
+      background: #0b1220;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    footer {
+      background: var(--header);
+      color: white;
+      text-align: center;
+      padding: 18px;
+      margin-top: 28px;
+      font-size: 13px;
+    }
+
+    @media (min-width: 780px) {
+      .grid.two {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+
+      .kpi-row {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .artifacts-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sai Charan G</h1>
+    <p class="subtitle">Network Engineer | Network Operations | Troubleshooting | Cloud & Infrastructure Support</p>
+    <p class="meta">
+      <a href="mailto:saicharangopagoni.10@gmail.com">saicharangopagoni.10@gmail.com</a> ·
+      <a href="tel:+13137572291">+1 (313) 757-2291</a>
+    </p>
+
+    <div class="btn-row">
+      <a class="btn secondary" href="#projects">View Case Studies</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Case Studies</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="grid two">
+      <div class="card">
+        <p>
+          Network Engineer with 3 years of experience supporting network operations, infrastructure coordination, and system reliability across global environments. Skilled in network monitoring, troubleshooting, connectivity analysis, incident resolution, and documentation. Experienced in supporting enterprise environments with strong focus on uptime, performance, and cross-functional collaboration.
+        </p>
+
+        <div class="kpi-row">
+          <div class="kpi"><strong>99.9%</strong><span>System uptime</span></div>
+          <div class="kpi"><strong>22%</strong><span>Latency improvement</span></div>
+          <div class="kpi"><strong>30%</strong><span>Faster incident resolution</span></div>
+          <div class="kpi"><strong>100+</strong><span>Incidents resolved</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 8px;">Core Focus Areas</h3>
+        <ul>
+          <li>Network monitoring and performance analysis</li>
+          <li>Incident troubleshooting and root cause support</li>
+          <li>VPN, access controls, and connectivity validation</li>
+          <li>Cloud networking basics in AWS and Azure</li>
+          <li>Technical documentation and operational support</li>
+        </ul>
+
+        <div class="pill-row">
+          <span class="pill">TCP/IP</span>
+          <span class="pill">DNS</span>
+          <span class="pill">DHCP</span>
+          <span class="pill">VPN</span>
+          <span class="pill">LAN/WAN</span>
+          <span class="pill">AWS VPC</span>
+          <span class="pill">Azure</span>
+          <span class="pill">Wireshark</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Technical Case Studies</h2>
+
+    <div class="card">
+      <h3 style="margin:0;">Case Study 1: Network Performance Monitoring & Uptime Optimization</h3>
+      <p style="color:var(--muted); margin:6px 0 0;">Network Engineer · Cognizant, USA</p>
+
+      <p style="margin-top:12px;">
+        Supported end-to-end network operations for cloud-based applications, focusing on uptime, performance visibility, and proactive issue identification through monitoring dashboards and logs.
+      </p>
+
+      <div class="kpi-row">
+        <div class="kpi"><strong>99.9%</strong><span>Uptime</span></div>
+        <div class="kpi"><strong>22%</strong><span>Latency improvement</span></div>
+        <div class="kpi"><strong>24/7</strong><span>Operations support mindset</span></div>
+        <div class="kpi"><strong>Multi-env</strong><span>Distributed systems support</span></div>
+      </div>
+
+      <h4 style="margin:14px 0 6px;">My contributions</h4>
+      <ul>
+        <li>Monitored network performance using dashboards and logging tools to proactively detect bottlenecks.</li>
+        <li>Supported high availability across distributed systems and minimized service disruptions.</li>
+        <li>Coordinated with infrastructure and development teams to improve latency and response time.</li>
+        <li>Helped maintain operational stability during deployments and network-dependent releases.</li>
+      </ul>
+
+      <h4 style="margin:14px 0 6px;">Artifacts</h4>
+      <div class="artifacts-grid">
+        <div class="artifact">
+          <img src="assets/network-dashboard.png" alt="Network monitoring dashboard">
+          <div class="cap"><strong>Monitoring Dashboard:</strong> Sample performance and uptime view.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/uptime-report.png" alt="Uptime report screenshot">
+          <div class="cap"><strong>Uptime Report:</strong> Example of uptime and response tracking.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/alert-summary.png" alt="Alert summary screenshot">
+          <div class="cap"><strong>Alert Summary:</strong> Example of issue detection and alert monitoring.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0;">Case Study 2: Incident Resolution & Connectivity Troubleshooting</h3>
+      <p style="color:var(--muted); margin:6px 0 0;">Cognizant, USA · Infosys, India</p>
+
+      <p style="margin-top:12px;">
+        Worked across incidents involving connectivity, performance, and enterprise network reliability by analyzing logs, validating configurations, and collaborating with cross-functional teams for resolution.
+      </p>
+
+      <div class="kpi-row">
+        <div class="kpi"><strong>30%</strong><span>Faster resolution</span></div>
+        <div class="kpi"><strong>100+</strong><span>Incidents handled</span></div>
+        <div class="kpi"><strong>RCA</strong><span>Root cause analysis support</span></div>
+        <div class="kpi"><strong>Teamwork</strong><span>Cross-functional coordination</span></div>
+      </div>
+
+      <h4 style="margin:14px 0 6px;">My contributions</h4>
+      <ul>
+        <li>Troubleshot network connectivity issues in collaboration with infrastructure and development teams.</li>
+        <li>Analyzed traffic, logs, and alerts to identify bottlenecks and recurring issues.</li>
+        <li>Performed root cause analysis and contributed to fixes that improved overall system reliability.</li>
+        <li>Supported faster issue resolution through documentation and repeatable troubleshooting workflows.</li>
+      </ul>
+
+      <h4 style="margin:14px 0 6px;">Artifacts</h4>
+      <div class="artifacts-grid">
+        <div class="artifact">
+          <img src="assets/incident-workflow.png" alt="Incident workflow diagram">
+          <div class="cap"><strong>Incident Workflow:</strong> Sample issue triage and escalation flow.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/rca-summary.png" alt="Root cause analysis summary">
+          <div class="cap"><strong>RCA Summary:</strong> Example incident analysis document.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/troubleshooting-checklist.png" alt="Troubleshooting checklist screenshot">
+          <div class="cap"><strong>Troubleshooting Checklist:</strong> Step-by-step connectivity validation process.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0;">Case Study 3: Configuration Support, Cloud Networking & Documentation</h3>
+      <p style="color:var(--muted); margin:6px 0 0;">Infosys, India · Network Support Internship</p>
+
+      <p style="margin-top:12px;">
+        Assisted with enterprise network configuration support including IP addressing, subnetting, VLANs, access controls, and deployment validation, while maintaining clear operational documentation.
+      </p>
+
+      <div class="kpi-row">
+        <div class="kpi"><strong>25%</strong><span>Operational efficiency improvement</span></div>
+        <div class="kpi"><strong>IP/VLAN</strong><span>Basic configuration support</span></div>
+        <div class="kpi"><strong>AWS VPC</strong><span>Cloud networking basics</span></div>
+        <div class="kpi"><strong>Docs</strong><span>Knowledge sharing</span></div>
+      </div>
+
+      <h4 style="margin:14px 0 6px;">My contributions</h4>
+      <ul>
+        <li>Assisted in configuring IP addressing, subnetting, VLANs, and access controls.</li>
+        <li>Validated connectivity during deployments and upgrades to reduce downtime.</li>
+        <li>Supported LAN/WAN troubleshooting by checking IP, DNS, and DHCP configurations.</li>
+        <li>Maintained configuration and troubleshooting documentation to improve team efficiency.</li>
+      </ul>
+
+      <h4 style="margin:14px 0 6px;">Artifacts</h4>
+      <div class="artifacts-grid">
+        <div class="artifact">
+          <img src="assets/network-topology.png" alt="Network topology diagram">
+          <div class="cap"><strong>Network Topology:</strong> Sample sanitized topology view.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/configuration-sheet.png" alt="Configuration documentation screenshot">
+          <div class="cap"><strong>Configuration Sheet:</strong> Example of structured documentation.</div>
+        </div>
+
+        <div class="artifact">
+          <img src="assets/connectivity-validation.png" alt="Connectivity validation checklist">
+          <div class="cap"><strong>Connectivity Validation:</strong> Deployment verification example.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <h3 style="margin:0;">Network Engineer · Cognizant, USA</h3>
+      <p style="color:var(--muted); margin:6px 0 0;">Jun 2025 – Present</p>
+      <ul>
+        <li>Supported end-to-end network operations for cloud-based applications, ensuring 99.9% uptime.</li>
+        <li>Improved latency and response times by 22% through monitoring and bottleneck analysis.</li>
+        <li>Reduced incident resolution time by 30% through cross-functional troubleshooting.</li>
+        <li>Assisted in VPN, access control, and AWS VPC-related networking support.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0;">Associate Network Engineer · Infosys, India</h3>
+      <p style="color:var(--muted); margin:6px 0 0;">Jan 2021 – Jul 2023</p>
+      <ul>
+        <li>Supported enterprise infrastructure by monitoring routers, switches, and firewall configurations.</li>
+        <li>Resolved 100+ incidents through analysis, root cause support, and cross-team collaboration.</li>
+        <li>Assisted with IP addressing, subnetting, VLANs, and access control support.</li>
+        <li>Improved knowledge sharing through documentation and troubleshooting procedures.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0;">Network Support Intern</h3>
+      <ul>
+        <li>Assisted with LAN/WAN connectivity troubleshooting using IP, DNS, and DHCP validation.</li>
+        <li>Supported alert monitoring and early issue detection for improved stability.</li>
+        <li>Participated in deployments and connectivity validation for smooth system integration.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 style="margin:0 0 8px;">Networking & Infrastructure</h3>
+        <div class="pill-row">
+          <span class="pill">TCP/IP</span>
+          <span class="pill">DNS</span>
+          <span class="pill">DHCP</span>
+          <span class="pill">Routing & Switching</span>
+          <span class="pill">VPN</span>
+          <span class="pill">Firewalls</span>
+          <span class="pill">LAN/WAN</span>
+          <span class="pill">Connectivity Analysis</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 8px;">Cloud & Systems</h3>
+        <div class="pill-row">
+          <span class="pill">AWS VPC</span>
+          <span class="pill">EC2 Basics</span>
+          <span class="pill">Azure Fundamentals</span>
+          <span class="pill">Windows</span>
+          <span class="pill">Linux</span>
+          <span class="pill">Cloud Networking Basics</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 8px;">Monitoring & Tools</h3>
+        <div class="pill-row">
+          <span class="pill">Wireshark</span>
+          <span class="pill">Cisco Packet Tracer</span>
+          <span class="pill">Log Analysis</span>
+          <span class="pill">Performance Monitoring</span>
+          <span class="pill">Jira</span>
+          <span class="pill">Confluence</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 8px;">Core Competencies</h3>
+        <div class="pill-row">
+          <span class="pill">Problem Solving</span>
+          <span class="pill">Analytical Thinking</span>
+          <span class="pill">Communication</span>
+          <span class="pill">Team Collaboration</span>
+          <span class="pill">Documentation</span>
+          <span class="pill">Attention to Detail</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education & Certification</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Master’s in Information Technology and Management</strong> — Campbellsville University, Kentucky, USA</li>
+        <li><strong>Bachelor in Electronics and Communication Engineering</strong> — Sreyas Institute of Engineering and Technology</li>
+        <li><strong>Certification:</strong> Microsoft Certified Azure Fundamentals</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p><strong>Email:</strong> <a href="mailto:saicharangopagoni.10@gmail.com">saicharangopagoni.10@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+13137572291">+1 (313) 757-2291</a></p>
+      <p><strong>Portfolio Goal:</strong> Showcase technical troubleshooting, network support, cloud basics, and operational reliability work.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Sai Charan G | Network Engineer Portfolio</p>
+  </footer>
+
+</body>
+</html>
